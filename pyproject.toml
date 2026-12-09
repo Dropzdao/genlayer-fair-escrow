@@ -1,0 +1,5 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "direct: mark test as using direct contract execution (no simulator)",
+]
